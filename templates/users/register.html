@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %} Registration Page {% endblock title %}
+
+{% block content %}
+  <section id="register">
+    <div class="container">
+        <div class="row my-5">
+            <div class="col-md-5 mx-auto">
+                <div class="card">
+                    <div class="card-header text-center bg-secondary text-white display-4">Registration Form</div>
+                    <div class="card-body">
+                        <form action="" enctype="multipart/form-data" method="post">
+                            {% csrf_token %}
+                            {{forms.as_p}}
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-secondary">Register</button>
+                            </div>
+                            <div class="text-center my-3">
+                                <span><a href="{% url 'login' %}">Already have an Account? </a> <a href="{% url 'login' %}" class="text-decoration-none">Sign-in here</a> </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+{% endblock content %}

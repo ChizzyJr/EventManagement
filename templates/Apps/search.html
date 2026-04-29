@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}
+Search
+{% endblock title %}
+{% block content %}
+<section id="Search">
+  <!-- <img src="/eventpro/static/img/Event image.png" alt="" class="img-fluid"> -->
+  <!-- <div class="card border-0 text-white">
+    <img class="card-img" src="/eventpro/static/img/Event image.png" alt="Title" />
+    <div class="card-img-overlay">
+      <div class="container">
+        <form action="{% url 'search' %}" class="action" method="GET">
+          <input class="w-100 rounded-5 border-0" type="search" id="keyword" name="keyword" placeholder="Search for events"
+            style="padding: 10px 50px;">
+        </form>
+      </div>
+      <p class="card-text"></p>
+    </div>
+  </div> -->
+
+  <div class="container">
+    <div class="intro text-center">
+      <div class="row">
+        {% if results %}
+        <h1>Upcoming Events</h1> <form action="{% url 'search' %}" class="action" method="get">
+          {% csrf_token %}
+          <input class="w-50 rounded-5 border-0 bg-dark" type="search" id="keyword" name="keyword" placeholder="Search for events"
+            style="padding: 10px 50px;">
+        </form>
+        {% for event in results %}
+        <div class="col-md-4">
+          <div class="card my-2 border-0" class="w-100">
+            <img src="{{event.image1.url}}" class="card-img-top rounded-2 w-100" alt="{{event.name}}" height="220">
+            <div class="card-body">
+              <h5 class="card-title fs-5" style="font-family: 'Ubuntu', sans-serif;"><strong>{{event.name}}</strong>
+              </h5>
+              <p class="card-text">
+              <h4><i class="bi bi-geo-alt text-secondary"></i>{{event.location}}</h4>
+              </p>
+              <p>{{event.venue}}</p>
+              <p>{{event.date}}</p>
+              <a href="{% url 'detail' event.id %}" class="btn btn-secondary">Click for more details</a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+        {% else %}
+        <div class="container mb-5">
+          <div class="row justify-content-center">
+            <div class="col-md-7">
+              <h1 class="">No such event available</h1>
+              <img src="/eventpro/static/img/undraw_Notify_re_65on.png" class="w-100 bg-danger" alt="">
+              <a href="{% url 'event' %}" class="my-1 rounded-2 bg-dark border border-none fs-5 text-center text-white text-decoration-none mx-auto ms-md-auto col-8 col-md-4" style="padding: 5px 9px 10px 8px;">Check More Events</a>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock content %}

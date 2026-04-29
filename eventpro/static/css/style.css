@@ -1,0 +1,315 @@
+.carousel-control-prev:hover, .carousel-control-next:hover {
+  background: none !important;
+}
+
+.dot-spinner {
+    --uib-size: 2.8rem;
+    --uib-speed: .9s;
+    --uib-color: #183153;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: var(--uib-size);
+    width: var(--uib-size);
+  }
+  
+  .dot-spinner__dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .dot-spinner__dot::before {
+    content: '';
+    height: 20%;
+    width: 20%;
+    border-radius: 50%;
+    background-color: var(--uib-color);
+    transform: scale(0);
+    opacity: 0.5;
+    animation: pulse0112 calc(var(--uib-speed) * 1.111) ease-in-out infinite;
+    box-shadow: 0 0 20px rgba(18, 31, 53, 0.3);
+  }
+  
+  .dot-spinner__dot:nth-child(2) {
+    transform: rotate(45deg);
+  }
+  
+  .dot-spinner__dot:nth-child(2)::before {
+    animation-delay: calc(var(--uib-speed) * -0.875);
+  }
+  
+  .dot-spinner__dot:nth-child(3) {
+    transform: rotate(90deg);
+  }
+  
+  .dot-spinner__dot:nth-child(3)::before {
+    animation-delay: calc(var(--uib-speed) * -0.75);
+  }
+  
+  .dot-spinner__dot:nth-child(4) {
+    transform: rotate(135deg);
+  }
+  
+  .dot-spinner__dot:nth-child(4)::before {
+    animation-delay: calc(var(--uib-speed) * -0.625);
+  }
+  
+  .dot-spinner__dot:nth-child(5) {
+    transform: rotate(180deg);
+  }
+  
+  .dot-spinner__dot:nth-child(5)::before {
+    animation-delay: calc(var(--uib-speed) * -0.5);
+  }
+  
+  .dot-spinner__dot:nth-child(6) {
+    transform: rotate(225deg);
+  }
+  
+  .dot-spinner__dot:nth-child(6)::before {
+    animation-delay: calc(var(--uib-speed) * -0.375);
+  }
+  
+  .dot-spinner__dot:nth-child(7) {
+    transform: rotate(270deg);
+  }
+  
+  .dot-spinner__dot:nth-child(7)::before {
+    animation-delay: calc(var(--uib-speed) * -0.25);
+  }
+  
+  .dot-spinner__dot:nth-child(8) {
+    transform: rotate(315deg);
+  }
+  
+  .dot-spinner__dot:nth-child(8)::before {
+    animation-delay: calc(var(--uib-speed) * -0.125);
+  }
+  
+  @keyframes pulse0112 {
+    0%,
+    100% {
+      transform: scale(0);
+      opacity: 0.5;
+    }
+  
+    50% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  
+  .main-loader {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.disappear {
+    display: none !important;
+}
+
+.navbar-brand {
+    font-family: 'Ubuntu', sans-serif;
+}
+.nav-item {
+  text-align: center;
+  position: relative;
+}
+.nav-item a {
+  color: white !important;
+
+}
+.nav-item a:hover{
+  color: black !important;
+}
+.active{
+  font-weight: bold !important;
+}
+.active:hover{
+  color: white !important;
+}
+
+.iconn{
+  
+}
+
+/* .nav-item:hover {
+    text-decoration: underline;
+    border-bottom: 2px solid white;
+} */
+
+.carousel-inner {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+/* footer */
+.footing{
+  padding: 120px 0;
+} 
+
+.foot{
+  margin: 0 8rem !important;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/***** End Not Compulsory *****/
+button {
+  border: 0;
+  background: black;
+  color: white;
+}
+
+button:hover {
+  transition: .8s ease all;
+  background: white;
+  color: black;
+}
+
+.flyer {
+  position: relative;
+  width: 80%;
+  background-color: plum;
+  top: -150px; left: 10%;
+  padding: 20px;
+  box-shadow: -2rem 0px 0px 7px rgba(45, 45, 45, 0.151);
+}
+
+ul li a {
+  color: white;
+}
+
+ul li a:hover {
+  transition: .6s ease-out;
+  color: plum;
+}
+
+.links a {
+  color: white;
+  background: plum;
+  cursor: alias;
+}
+
+.links a:hover {
+  color: plum;
+  background: white;
+  transition: .3s ease all;
+}
+
+/* button */
+/* .btn:hover {
+    opacity: 0;
+    transition: all 0.2s;
+    height: 2px;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+} */
+
+/* .clearfix {
+    background: url('/');
+} */
+
+/* .background::before {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background-image: url(/eventpro/static/img/about\ image\ 1.jpg)!important;
+  background-size: cover;
+  background-position: top center;
+  height: 100vh;
+  opacity: 0.5;
+} */
+
+* my-hover {
+  color: white;
+  background: green !important;
+}
+* my-hover:hover {
+  color: green;
+  background: white !important;
+}
+
+
+.foot {
+  margin: 0 8rem;
+}
+
+ /* button */
+
+ .abt a {
+  color: white !important;
+  background-color: black;
+  /* padding: 10px 15px !important; */
+ }
+ .abt a:hover{
+  color: black !important;
+  background-color: white;
+  transition: .5s;
+ }
+ .abt2 a {
+  color: black !important;
+  background-color: white;
+  /* padding: 10px 15px !important; */
+ }
+ .abt2 a:hover{
+  color: white !important;
+  background-color: black;
+  transition: .5s;
+ }
+
+ /* dashboard */
+ .alignment {
+  margin-left: 280px;
+}
+
+@media screen and (max-width: 991px) {
+#linkz {
+  display: none !important;
+}
+
+.alignment {
+  margin-left: auto !important;
+}
+}
+
+
+
+@media screen and (max-width: 540px) {
+.foot {
+  margin: 0 1rem !important;
+}
+.flyer {
+  position: relative;
+  top: -78px; left: 10%;
+  padding: 20px;
+  box-shadow: none;
+}
+}

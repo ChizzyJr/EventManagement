@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %} About Page {% endblock title %}
+
+{% block content %}
+<section id="about">
+  <!-- <div class="background" style="background-image: url(/eventpro/static/img/about\ image\ 1.jpg); height: 100vh; opacity: 0.5;">
+    <p class="text-center text-dark" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000" style="font-family: 'Ubuntu', sans-serif; font-size: 100px;">About Us <br><h3 class="text-center fs-5 text-dark" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000">Learn More about EventHarmony</h3></p>
+  </div> -->
+  <div class="card bg-dark border-0 text-white">
+    <img class="card-img w-100" src="/eventpro/static/img/about image 1.jpg" style="opacity: 0.5;" alt="Title" />
+    <div class="card-img-overlay">
+      <h4 class="card-title text-center display-4" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000" style="font-family: 'Ubuntu', sans-serif;">About Us</h4>
+      <p class="card-text text-center display-5" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000" style="font-family: 'Ubuntu', sans-serif;">Learn More About Event Harmony</p>
+    </div>
+  </div>
+  
+  <!-- <img src="/eventpro/static/img/about image 1.jpg" alt="" class="img-fluid"> -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 my-2">
+        <div data-aos="fade-right">
+        <img src="{% static 'img/event-background.jpg' %}" alt="" class="w-100 rounded-3">
+      </div>
+      </div>
+      <div class="col-md-6">
+        <div data-aos="fade-down">
+        <h4 class="fs-5 lh-lg w-100" style="font-family: 'Ubuntu', sans-serif;"><strong>Event Harmony</strong> involves the planning, execution, and supervision of events, ranging from small meetings to large conferences or festivals. It encompasses a wide range of activities and tasks to ensure that an event runs smoothly and meets its objectives. Here are some key aspects of event harmony: </h4><br>
+
+        <h4 class="fs-5 lh-lg w-100" style="font-family: 'Ubuntu', sans-serif;"><strong>Planning:</strong> This is a crucial phase where the event's purpose, goals, and scope are defined. It involves creating a detailed plan that includes the event's timeline, budget, venue selection, and logistics. In Event Harmony we structure our plans</h4> <br>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h4 class="fs-5 lh-lg" style="font-family: 'Ubuntu', sans-serif;"><strong>Venue Selection:</strong>  Choosing the right venue is critical to the success of an event. Factors such as capacity, location, facilities, and cost need to be considered.</h4> <br>
+        <h4 class="fs-5 lh-lg" style="font-family: 'Ubuntu', sans-serif;"><strong>Budgeting:</strong> Event Harmony create and manage budgets to allocate resources appropriately. This includes estimating costs for venues, entertainment, marketing, and other expenses.</h4> <br>
+      </div>
+      <div class="col-md-6">
+        <img src="/eventpro/static/img/undraw_special_event_4aj8.png" alt="" class="w-100">
+      </div>
+    </div>
+   </div>
+
+   <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <img src="/eventpro/static/img/undraw_Events_re_98ue.png" alt="" class="w-100">
+      </div>
+      <div class="col-md-6">
+        <h4 class="fs-5 lh-lg" style="font-family: 'Ubuntu', sans-serif;"><strong>Marketing:</strong> We are not yet in the market we only have a website where you can reach out on the team and contact us.</h4>
+        <h4 class="fs-5 lh-lg" style="font-family: 'Ubuntu', sans-serif;"><strong>Registration:</strong> We urge our customers to provide the neccessary information in other for them to participate in the upcoming events</h4>
+        <h4 class="fs-5 lh-lg" style="font-family: 'Ubuntu', sans-serif;"><strong>Logistics:</strong> We have good accommodation(hotels,lounge e.t.c) where people can stay overnight till day-breaks, audio visual-equipment for hire, catering-services e.t.c</h4>
+        <a href="" class="rounded-1 bg-secondary border border-none fs-5 text-center text-white text-decoration-none" style="padding: 5px 9px 10px 8px;">Learn More</a>
+      </div>
+    </div>
+   </div>
+<div class="d-flex justify-content-center my-2">
+  <h1>Our vision</h1>
+  <h1 class="bi bi-eyeglasses"></h1>
+  </div>
+   <div class="container mb-5">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="fs-5 lh-lg"><strong>Vision:</strong> Our vision is to create an inclusive and inspiring annual technology conference that brings together thought leaders, professionals, and enthusiasts to explore the latest innovations, share knowledge, and foster meaningful connections. We are committed to promoting diversity, sustainability, and the transformative power of technology in shaping a better future.</p>
+      </div>
+      <div class="col-md-6">
+        <img src="/eventpro/static/img/buss event.avif" alt="" class="w-100 my-1 rounded-5">
+      </div>
+    </div>
+   </div>
+</section>
+{% endblock content %}

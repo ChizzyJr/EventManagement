@@ -1,0 +1,42 @@
+ {% with url_name=request.resolver_match.url_name %}
+ {% load static %}
+ <nav class="navbar navbar-expand-sm navbar-light {% if url_name == 'index' %} bg-secondary {% elif url_name == 'dashboard' %}  d-none {% else %} bg-dark {% endif %} p-3 ">
+      <div class="container nav-item">
+        <a class="navbar-brand text-white" href="{% url 'index' %}"><img src="{% static 'img/icons-removebg-preview.png' %}" style="width: 40px; margin-top: 0;" alt=""><strong>Event</strong>Harmony</a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+       
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+            <ul class="navbar-nav mt-2 mt-lg-0 ms-auto">
+                <li class="nav-item mx-2">
+                    <a class="nav-link {% if url_name ==  'index' %} active {% endif %} text-white" href="{% url 'index' %}" aria-current="page">Home <span class="visually-hidden">(current)</span></a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link {% if url_name ==  'about' %} active {% endif %} text-white" href="{% url 'about' %}">About</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link {% if url_name ==  'speakers' %} active {% endif %} text-white" href="{% url 'speakers' %}">Speakers</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link {% if url_name ==  'event' %} active {% endif %} text-white" href="{% url 'event' %}">Events</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link {% if url_name ==  'contact' %} active {% endif %} text-white" href="{% url 'contact' %}">Contact</a>
+                </li>
+                <!-- <h3 class="bi bi-search text-white"></h3> -->
+                <a href="{% url 'login' %}" class="text-decoration-none"><h3 class="bi bi-person-fill text-white"></h3></a>
+                <!-- <div class="button"><a href="" class="text-decoration-none text-dark mx-2" style="margin-top: 2px;">Get Started</a></div> -->
+                <li class="nav-item dropdown">
+                    <div class="dropdown-menu" aria-labelledby="dropdownId">
+                        <a class="dropdown-item" href="#">Action 1</a>
+                        <a class="dropdown-item" href="#">Action 2</a>
+                    </div>
+                </li>
+            </ul>
+            
+        </div>
+   </div>
+ </nav>
+ {% endwith %}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+Speakers
+{% endblock title %}
+{% block content %}
+<section id="speakers">
+  <img class="card-img" src="{% static 'img/conference.jpg' %}" alt="Title" />
+  <div class="card my-5 border-0">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card mb-3" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="{% static 'img/user.png' %}" class="img-fluid rounded-start" alt="Card title" />
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h5 class="card-title">Mr Dele</h5>
+                  <p class="card-text">
+                    This is a wider card with supporting text below as a
+                    natural lead-in to additional content. This content is a
+                    little bit longer.
+                  </p>
+                  <p class="card-text">
+                    <small class="text-muted">Last updated 3 mins ago</small>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-6">
+          <div class="card mb-3" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="{% static 'img/user.png' %}" class="img-fluid rounded-start" alt="Card title" />
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h5 class="card-title">Mr Nath</h5>
+                  <p class="card-text">
+                    This is a wider card with supporting text below as a
+                    natural lead-in to additional content. This content is a
+                    little bit longer.
+                  </p>
+                  <p class="card-text">
+                    <small class="text-muted">Last updated 3 mins ago</small>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- <div class="card-img-overlay">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <img src="/eventpro/static/img/speaker_img-removebg-preview.png" alt="" class="img-fluid w-100 align-items-center" style="height: 130%;">
+            </div>
+          </div>
+        </div>
+        <h4 class="card-title text-center" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000" style="font-size: 100px; font-family: 'Ubuntu', sans-serif;">About Us</h4>
+        <p class="card-text text-center" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="2000" style="font-size: 40px; font-family: 'Ubuntu', sans-serif;">Learn More About Event Harmony</p>
+      </div> -->
+  <!-- <div style="background-image: url(/eventpro/static/img/speaker\ img.jpg); height: 50vh;"></div> -->
+</section>
+{% endblock content %}

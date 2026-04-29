@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %} User Dashboard {% endblock title %}
+
+{% block content %}
+
+
+<section id="dashboard" class="mb-5">
+
+    <!-- body -->
+    <main class="bg-light d-flex justify-content-between ">
+        <div id="linkz" class="d-flex flex-column flex-shrink-0 p-3 bg-white" style="width: 280px; position: relative;">
+          <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-dark text-decoration-none">
+            <a class="navbar-brand text-dark" href="{% url 'index' %}"><img src="{% static 'img/icons-removebg-preview.png' %}" style="width: 40px; margin-top: 0;" alt=""><strong>Event</strong>Harmony</a>
+          </a>
+          <hr>
+          <ul class="nav nav-pills flex-column mb-auto">
+            <li class="nav-item my-2">
+              <a href="{% url 'dashboard' %}" class="nav-link py-3 active" aria-current="page">
+                <i class="bi bi-ui-radios-grid"></i>
+                Dashboard
+              </a>
+            </li>
+            <li class="nav-item my-2">
+              <a href="{% url 'event' %}" class="nav-link py-3 bg-info link-dark">
+                <i class="bi bi-rocket-fill"></i>
+                Events
+              </a>
+            </li>
+            <!-- <li class="nav-item my-2">
+              <a href="#" class="nav-link py-3 link-dark">
+                <i class="bi bi-bullseye"></i>
+                Missions and Rewards<i class="bi bi-fire"></i>
+              </a>
+            </li> -->
+            <li class="nav-item my-2">
+              <div class="card text-start bg-light">
+                <div class="card-body">
+                    <h4 class="card-title">Title Blog</h4>
+                    <p class="card-text">Learn how to optimize your experience</p>
+                    <div class="d-flex justify-content-between">
+                        <p>Read Blog</p>
+                        <a class="btn btn-primary" href="#" role="button"><i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item my-2">
+              <a href="{% url 'logout' %}" class="nav-link py-3 bg-info link-dark">
+                <i class="bi bi-box-arrow-right"></i>
+                Log out
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="alignment mx-auto ">
+            <div class="test-primary d-flex justify-content-between">
+                <h5 class="p-3 px-4">{{profile.username}}</h5>
+                <img src="" class="p-3" alt="">
+            </div>
+            <div class="test-primary d-flex justify-content-between">
+                <h1 class="p-4 fw-bold">Dashboard</h1>
+            </div>
+            <div class="d-flex justify-content-between p-3 bg-white m-4 rounded-4">
+                <div class="d-flex gap-2">
+                    <a class="btn btn-dark" href="#" role="button"><i class="bi bi-person-add fs-4"></i></i></a>
+                    <div class="d-flex" style="flex-direction: column;">
+                        <h5>Hello Johnny_! <i class="bi bi-info-circle-fill ps-2"></i></h5>
+                        <!-- <small class="text-warning">Pending: 0 <i class="bi bi-info-circle-fill ps-2"></i></h5> -->
+                    </div>
+                </div>
+                <a class="btn btn-primary" href="{% url 'event' %}" role="button"><i class="bi bi-calendar3-event"></i> Book An Event</a>
+            </div>
+            <div class="bg-white m-4">
+                <div class="row">
+                    <div class="col-md-4 p-3">
+                        <div class="card text-start bg-light">
+                            <div class="card-body">
+                                <h4 class="card-title">Title Blog</h4>
+                                <p class="card-text">Learn how to optimize your experience</p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="col-md-4 p-3">
+                        <div class="card text-start bg-light">
+                            <div class="card-body">
+                                <h4 class="card-title">Title Blog</h4>
+                                <p class="card-text">I don try abeg</p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="col-md-4 p-3">
+                        <div class="card text-start bg-light">
+                            <div class="card-body">
+                                <h4 class="card-title">Title Blog</h4>
+                                <p class="card-text">Learn how to optimize your experience</p>
+                            </div>
+                          </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </main>
+      
+
+  </section>
+
+{% endblock content %}

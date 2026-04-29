@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}
+  Detail Page
+{% endblock title %}
+{% block content %}
+  <section id="detail">
+    <div class="container">
+        <div class="row my-3">
+            <div class="col-md-6">
+                <img src="{{detail.image1.url}}" alt="" class="img-fluid">
+                <h4 class="text-center my-1">{{detail.name}}</h4>
+                <!-- <a href="" class="rounded-1 bg-secondary border border-none fs-5 text-center text-white text-decoration-none" style="padding: 5px 9px 10px 8px;">Book here</a> -->
+            </div>
+            <div class="col-md-6">
+              <iframe src="{{detail.map}}" frameborder="0" class="w-100" width="600" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-refeaarrer-when-downgrade"></iframe>
+              <h5>{{detail.description}}</h5>
+            </div>
+        </div>
+        <h1 class="text-center">Event Speakers</h1>
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-md-6">
+              <img src="/eventpro/static/img/avatar.jpg" alt="" class="w-100">
+              <p class="text-center">Mrs. Dolapo</p>
+            </div>
+            <div class="col-md-6 mb-5">
+              <img src="/eventpro/static/img/ava.jpg" alt="" class="w-100">
+              <p class="text-center">Mr Nathniel Bassey</p>
+              <a href="{% url 'login' %}" class="rounded-1 bg-secondary border border-none fs-5 mx-auto text-white text-decoration-none" style="padding: 5px 9px 10px 8px;">Book Now!</a>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+{% endblock content %}
